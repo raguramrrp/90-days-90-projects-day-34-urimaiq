@@ -48,4 +48,4 @@ test-results/
 
 # Raw screenshots folder (excluded from git push)
 /screenshots/
-screenshots/
+!docs/screenshots/

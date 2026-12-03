@@ -24,24 +24,22 @@ Citizens often struggle to navigate fragmented central and state welfare portals
 - **Protected Governance Console:** Role-based administration (`admin`, `reviewer`), JSON/CSV/PDF draft imports (isolated as `pending_review`), version history, audit logs, and real database analytics visualized with Plotly.
 
 ## 4. Screenshots
-High-resolution (`2x` HiDPI, `2880×1800` desktop & `780px` wide mobile) screenshots of all 17 core features are captured into `screenshots/` (excluded from Git pushes via `.gitignore`) by running:
-```powershell
-.\.venv\Scripts\python.exe scripts\capture_screenshots.py
-```
-Captured views include:
-- `01_home_desktop_tamil_nadu.png` — Desktop Home (Tamil Nadu: 22 verified schemes)
-- `02_home_desktop_all_india.png` — Desktop Home (All India National: 9 verified schemes)
-- `03_home_tamil_language.png` — Full Tamil UI localization
-- `04_discover_semantic_search.png` & `05_discover_tamil_search.png` — Hybrid English & Tamil semantic search
-- `06_scheme_detail_overview_calculator.png` & `07_scheme_detail_documents_checklist.png` — Scheme detail, benefit estimator, and document checklist
-- `08_eligibility_questionnaire_steps.png` & `09_eligibility_results_breakdown.png` — Multi-step adaptive eligibility check & breakdown
-- `10_scheme_comparison_matrix.png` — Side-by-side 3-scheme comparison matrix
-- `11_updates_and_citizen_assistant.png` — Verified updates & retrieval-based assistant
-- `12_support_and_reporting.png` — Help guides, FAQs & error reporting
-- `13_auth_sign_in.png` — Authentication & password reset
-- `14_my_benefits_saved_and_tracker.png` — Citizen workspace & manual tracker
-- `15_admin_schemes_verification.png` & `16_admin_analytics_plotly.png` — Governance console & Plotly analytics
-- `17_mobile_responsive_home.png` — Mobile responsive layout (`390×844` @2x)
+
+### 1. Home Discovery Portal (Tamil Nadu & All India)
+*Horizontal top-navigation portal featuring natural-language search, adaptive eligibility status summary, live database counts, welfare category tiles, verified schemes carousel, comparison shortcut, and verified updates.*
+![URIMAIQ Home Discovery Portal](docs/screenshots/01-home-discovery-platform.png)
+
+### 2. Bilingual Tamil & English Semantic Search
+*Hybrid keyword and vector search supporting Tamil, English, and natural-language queries with explicit match reasons, department attribution, and source verification badges.*
+![URIMAIQ Bilingual Tamil Search](docs/screenshots/02-tamil-bilingual-search.png)
+
+### 3. Adaptive Eligibility Assessment & Rule Breakdown
+*Multi-step dynamic questionnaire evaluating verified scheme rules and presenting transparent outcomes (`Appears eligible`, `More info required`, `Appears ineligible`) with satisfied, unmet, and missing conditions.*
+![URIMAIQ Eligibility Results](docs/screenshots/03-eligibility-assessment-results.png)
+
+### 4. Side-by-Side Scheme Comparison & PDF Export
+*Neutral factual comparison matrix for up to three verified schemes highlighting differing criteria alongside one-click ReportLab PDF export.*
+![URIMAIQ Scheme Comparison](docs/screenshots/04-scheme-comparison-matrix.png)
 
 ## 5. Architecture Overview
 - **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Lucide Icons, Plotly.js (`frontend/`).
