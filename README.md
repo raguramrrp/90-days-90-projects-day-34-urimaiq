@@ -142,10 +142,5 @@ test.bat
 - URIMAIQ never asks for Aadhaar numbers or bank account numbers to search schemes or assess eligibility.
 - Citizens control profile/personalization/assessment consent flags, can export all personal data as JSON, and can permanently delete their account and uploaded documents.
 
-## 14. Learning Outcomes & Technical Skills
-- Full-stack architecture with FastAPI, SQLAlchemy 2.0, Alembic, React 18, TypeScript, and Tailwind CSS
-- Bilingual information retrieval (`FAISS`, `scikit-learn`, `SentenceTransformers`) and rule-based explainable AI
-- Document parsing (`PyMuPDF`, `python-docx`), ReportLab PDF generation, Plotly analytics, and multi-layer QA (`pytest`, `vitest`, `playwright`)
-
-## 15. License
+## 14. License
 MIT License — see `LICENSE`.
